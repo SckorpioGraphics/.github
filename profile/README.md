@@ -28,8 +28,8 @@ A journey into understanding how graphics work — from the mathematics behind a
     <td width="50%" align="center">
       <h3>SCKORPIO ENGINE</h3>
       <img width="2752" height="1482" alt="Screenshot 2026-09-08 at 11 03 50 AM" src="https://github.com/user-attachments/assets/9156a97f-19b2-481f-bf30-62092ebeb927" />
-      <p>Engineering a foundation for reusable graphics systems.</p>
-      <a href="https://github.com/SckorpioGraphics">Explore Repositories →</a>
+      <p>Engineering a graphics engine with multiple API support</p>
+      <a href="https://github.com/SckorpioGraphics/sckorpio-engine-web">Explore Project →</a>
     </td>
     <td width="50%" align="center">
       <h3>REAL-TIME WEBGL</h3>
@@ -43,13 +43,13 @@ A journey into understanding how graphics work — from the mathematics behind a
       <h3>WEBGL GRAPHICS</h3>
       <img width="2158" height="1522" alt="All" src="https://github.com/user-attachments/assets/6a2f7307-b111-4092-9823-5be52edf1286" />
       <p>Building the foundations of graphics programming with WebGL 2.</p>
-      <a href="https://github.com/SckorpioGraphics/YOUR_WEBGL_GRAPHICS_REPO">Explore Project →</a>
+      <a href="https://github.com/SckorpioGraphics/sckorpio-graphics-webgl">Explore Project →</a>
     </td>
     <td width="50%" align="center">
       <h3>WEBGPU & MODERN GRAPHICS</h3>
       <img width="1922" height="1072" alt="Screenshot 2026-09-07 at 5 39 00 AM" src="https://github.com/user-attachments/assets/e684931f-8052-466d-89c5-6726ade729db" />
       <p>Exploring modern GPU programming and rendering techniques.</p>
-      <a href="https://github.com/SckorpioGraphics">Explore Repositories →</a>
+      <a href="https://github.com/SckorpioGraphics/sckorpio-graphics-webgpu">Explore Project →</a>
     </td>
   </tr>
 </table>
